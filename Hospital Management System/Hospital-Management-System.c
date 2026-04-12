@@ -36,7 +36,7 @@ void saveData()
 void showStats()
 {
     printf("\nTotal Patients Treated: %d | ", totalTreated);
-    printf("Waiting: %d\n", (totalPatient - totalTreated));
+    printf("Waiting: %d\n", ((totalPatient-1) - totalTreated));
 }
 
 struct Patient
@@ -97,7 +97,7 @@ void enqueue(struct Patient p)
         }
         else
         {
-            while (temp != NULL && p.severity < temp->data.severity)
+            while (temp != NULL && p.severity <= temp->data.severity)
             {
                 prev = temp;
                 temp = temp->next;
@@ -156,10 +156,11 @@ void displayList()
     printf(CYAN "\n========== PATIENT RECORDS ==========\n" RESET);
     while (temp != NULL)
     {
-        printf("ID: %d | Name: %s | Age: %d | Severity: %d\n",
+        printf("ID: %d | Name: %s | Age: %d | Blood Group: %s | Severity: %d\n",
                temp->data.id,
                temp->data.name,
                temp->data.age,
+               temp->data.bloodGroup,
                temp->data.severity);
         temp = temp->next;
     }
