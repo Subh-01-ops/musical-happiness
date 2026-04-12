@@ -10,7 +10,7 @@
 #define CYAN "\033[1;36m"
 
 int totalTreated = 0;
-int totalPatient = 0;
+int totalPatient = 1;
 
 void loadData()
 {
