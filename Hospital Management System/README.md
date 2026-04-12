@@ -113,20 +113,12 @@ The system tracks:
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Concepts Used
 
 * C Programming Language
 * Standard Libraries (`stdio.h`, `stdlib.h`, etc.)
 * File Handling
 * ANSI Escape Codes (for colored output)
-
----
-
-## ⚠️ Limitations
-
-* No graphical interface (CLI-based)
-* Limited input validation
-* Data stored in plain text (not secure)
 
 ---
 
@@ -149,14 +141,8 @@ The system tracks:
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Note
 
 Developed as a **DSA Mini Project** to demonstrate practical implementation of data structures in real-world scenarios.
-
----
-
-## 💡 Note
-
-This project demonstrates how **data structures + file handling = real-world application systems**.
 
 ---
